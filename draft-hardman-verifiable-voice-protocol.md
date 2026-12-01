@@ -22,8 +22,8 @@ venue:
 #  type: Working Group
 #  mail: WG@example.com
 #  arch: https://example.com/WG
-  github: "dhh1128/vvp"
-  latest: "https://dhh1128.github.io/vvp/draft-hardman-verifiable-voice-protocol.html"
+  github: "provenant-dev/vvp"
+  latest: "https://provenant-dev.github.io/vvp/draft-hardman-verifiable-voice-protocol.html"
 
 author:
  -
