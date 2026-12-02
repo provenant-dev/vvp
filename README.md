@@ -2,16 +2,16 @@
 
 This is the working area for the individual Internet-Draft, "Verifiable Voice Protocol".
 
-* [Editor's Copy](https://dhh1128.github.io/vvp/#go.draft-hardman-verifiable-voice-protocol.html)
+* [Editor's Copy](https://provenant-dev.github.io/vvp/#go.draft-hardman-verifiable-voice-protocol.html)
 * [Datatracker Page](https://datatracker.ietf.org/doc/draft-hardman-verifiable-voice-protocol)
 * [Individual Draft](https://datatracker.ietf.org/doc/html/draft-hardman-verifiable-voice-protocol)
-* [Compare Editor's Copy to Individual Draft](https://dhh1128.github.io/vvp/#go.draft-hardman-verifiable-voice-protocol.diff)
+* [Compare Editor's Copy to Individual Draft](https://provenant-dev.github.io/vvp/#go.draft-hardman-verifiable-voice-protocol.diff)
 
 
 ## Contributing
 
 See the
-[guidelines for contributions](https://github.com/dhh1128/vvp/blob/main/CONTRIBUTING.md).
+[guidelines for contributions](https://github.com/provenant-dev/vvp/blob/main/CONTRIBUTING.md).
 
 Contributions can be made by creating pull requests.
 The GitHub interface supports creating pull requests using the Edit (✏) button.
